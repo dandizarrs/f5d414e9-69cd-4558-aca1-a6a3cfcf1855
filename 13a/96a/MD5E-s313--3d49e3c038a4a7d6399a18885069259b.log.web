@@ -1,0 +1,10 @@
+1796367773s 1 https://dandiarchive.s3.amazonaws.com/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/extensions/quality_metrics/metrics/index/.zarray?versionId=7rWv0059HHder6OA4cItpqlNmIlqUgOd
+1796367773s 1 https://api.dandiarchive.org/api/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Findex%2F.zarray&download=true
+1796367774s 1 https://dandiarchive.s3.amazonaws.com/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/extensions/quality_metrics/metrics/num_spikes/.zarray?versionId=jEMUU2QMUhsCAWEagoEx87u_QSAQXbcv
+1796367774s 1 https://api.dandiarchive.org/api/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/files?prefix=extensions%2Fquality_metrics%2Fmetrics%2Fnum_spikes%2F.zarray&download=true
+1796367774s 1 https://dandiarchive.s3.amazonaws.com/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/extensions/template_metrics/metrics/index/.zarray?versionId=fBeu8LkNRRJcMzApw92G_QEsMeZT2ZW5
+1796367774s 1 https://api.dandiarchive.org/api/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Findex%2F.zarray&download=true
+1796367774s 1 https://dandiarchive.s3.amazonaws.com/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/extensions/template_metrics/metrics/num_negative_peaks/.zarray?versionId=wX7vXodYCfbP2KigSw1hiN3Np4xMIeak
+1796367774s 1 https://api.dandiarchive.org/api/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fnum_negative_peaks%2F.zarray&download=true
+1796367774s 1 https://dandiarchive.s3.amazonaws.com/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/extensions/template_metrics/metrics/num_positive_peaks/.zarray?versionId=3eApzGyEmSm3.xiGYi8X8NsNDQQXVq1Z
+1796367774s 1 https://api.dandiarchive.org/api/zarr/f5d414e9-69cd-4558-aca1-a6a3cfcf1855/files?prefix=extensions%2Ftemplate_metrics%2Fmetrics%2Fnum_positive_peaks%2F.zarray&download=true
